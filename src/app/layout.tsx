@@ -3,6 +3,7 @@ import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Analytics } from "@vercel/analytics/next";
+import { Tracker } from "@/components/Tracker";
 
 export const metadata: Metadata = {
   title: "Heykel Hachiche ,  Data Governance & AI Compliance",
@@ -27,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main>{children}</main>
         <Footer />
         <Analytics />
+        <Tracker />
       </body>
     </html>
   );
