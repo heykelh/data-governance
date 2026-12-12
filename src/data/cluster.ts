@@ -206,6 +206,12 @@ export const CATEGORIES: ClusterCategory[] = [
         href: "https://last-seat-game.vercel.app/",
         tag: "Live",
       },
+            {
+        title: "Nabeul City",
+        desc: "Représentation 3D de Nabeul et Hammamet, construite d'après la vraie carte des deux villes.",
+        href: "https://nabeul-city.vercel.app/",
+        tag: "Live",
+      },
       {
         title: "Ce portfolio",
         desc: "Next.js, TypeScript et analytics Vercel : le site que vous parcourez.",

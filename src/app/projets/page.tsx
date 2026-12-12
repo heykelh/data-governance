@@ -172,6 +172,16 @@ const projects = [
     metier: "Applications et autres",
     year: "2026",
   },
+    {
+    title: "Nabeul City",
+    subtitle: "Nabeul et Hammamet en 3D",
+    desc: "Représentation en 3D des villes de Nabeul et Hammamet (Tunisie), construite d'après la vraie carte du territoire et à explorer directement dans le navigateur.",
+    tags: ["3D", "Cartographie", "Web", "Tunisie"],
+    href: "https://nabeul-city.vercel.app/",
+    color: "var(--accent-blue)",
+    metier: "Applications et autres",
+    year: "2026",
+  },
   {
     title: "PokéWatch",
     subtitle: "Market Surveillance Pokémon TCG",
