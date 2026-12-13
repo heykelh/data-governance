@@ -182,6 +182,16 @@ const projects = [
     metier: "Applications et autres",
     year: "2026",
   },
+    {
+    title: "Afrika Odyssey",
+    subtitle: "Le tour de l'Afrique en 8-bit",
+    desc: "Jeu rétro 8-bit gratuit à travers 55 pays d'Afrique et 20 pays bonus : runner infini de pays en pays par portails, mode aventure, 600+ lieux réels, boss, défi du jour, passeport et boutique. Bilingue FR/EN.",
+    tags: ["Jeu rétro", "8-bit", "55 pays", "Bilingue FR/EN"],
+    href: "https://afrika-odyssey.vercel.app/",
+    color: "var(--accent-blue)",
+    metier: "Applications et autres",
+    year: "2026",
+  },
   {
     title: "PokéWatch",
     subtitle: "Market Surveillance Pokémon TCG",

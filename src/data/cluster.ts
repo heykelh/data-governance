@@ -212,6 +212,12 @@ export const CATEGORIES: ClusterCategory[] = [
         href: "https://nabeul-city.vercel.app/",
         tag: "Live",
       },
+            {
+        title: "Afrika Odyssey",
+        desc: "Jeu rétro 8-bit gratuit à travers 55 pays d'Afrique : runner et aventure, 600+ lieux réels, boss, bilingue.",
+        href: "https://afrika-odyssey.vercel.app/",
+        tag: "Live",
+      },
       {
         title: "Ce portfolio",
         desc: "Next.js, TypeScript et analytics Vercel : le site que vous parcourez.",
