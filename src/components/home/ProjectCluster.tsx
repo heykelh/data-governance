@@ -4,6 +4,7 @@ import type { CSSProperties, MouseEvent as ReactMouseEvent, ReactNode } from "re
 import Link from "next/link";
 import { CATEGORIES, PROJECT_COUNT } from "@/data/cluster";
 import type { ClusterCategory, ClusterProject } from "@/data/cluster";
+import { trackClick } from "@/lib/track";
 
 const MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace";
 const PAD = 12;
@@ -176,6 +177,7 @@ function Row({
   hex,
   hot,
   lines,
+  catId,
   onEnter,
   onLeave,
 }: {
@@ -183,9 +185,11 @@ function Row({
   hex: string;
   hot: boolean;
   lines: number;
+  catId: string;
   onEnter: () => void;
   onLeave: () => void;
 }) {
+  const click = () => trackClick(p.title, catId);
   const inner = (
     <>
       <div style={{ flex: 1, minWidth: 0 }}>
@@ -231,12 +235,12 @@ function Row({
     boxShadow: hot ? `0 0 0 1px ${hex}` : "none",
     background: hot ? "var(--bg-card-hover)" : undefined,
   };
-  return p.internal ? (
-    <Link href={p.href} className="hh-row" style={style} onMouseEnter={onEnter} onMouseLeave={onLeave}>
+    return p.internal ? (
+    <Link href={p.href} className="hh-row" style={style} onMouseEnter={onEnter} onMouseLeave={onLeave} onClick={click} onAuxClick={click}>
       {inner}
     </Link>
   ) : (
-    <a href={p.href} target="_blank" rel="noreferrer" className="hh-row" style={style} onMouseEnter={onEnter} onMouseLeave={onLeave}>
+    <a href={p.href} target="_blank" rel="noreferrer" className="hh-row" style={style} onMouseEnter={onEnter} onMouseLeave={onLeave} onClick={click} onAuxClick={click}>
       {inner}
     </a>
   );
@@ -651,6 +655,7 @@ export function ProjectCluster() {
                     lines={activeD.cat.projects.length > 3 ? 1 : 2}
                     onEnter={() => setHot({ cat: activeD.cat.id, title: p.title })}
                     onLeave={() => setHot(null)}
+                    catId={activeD.cat.id}
                   />
                 ))}
               </div>
