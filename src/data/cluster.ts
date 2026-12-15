@@ -219,6 +219,12 @@ export const CATEGORIES: ClusterCategory[] = [
         tag: "Live",
       },
       {
+        title: "Taar, galerie d'art 3D",
+        desc: "Galerie d'art virtuelle en 3D : 3 salles, 12 œuvres, visite guidée et audioguide, démo pour artistes.",
+        href: "https://taar-galerie.vercel.app/",
+        tag: "Live",
+      },
+      {
         title: "Ce portfolio",
         desc: "Next.js, TypeScript et analytics Vercel : le site que vous parcourez.",
         href: "https://github.com/heykelh/data-governance",

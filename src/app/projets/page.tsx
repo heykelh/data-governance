@@ -193,6 +193,16 @@ const projects = [
     year: "2026",
   },
   {
+    title: "Taar, galerie d'art 3D",
+    subtitle: "Galerie d'art virtuelle en 3D",
+    desc: "Galerie d'art virtuelle aux couleurs de l'Afrique : on s'y promène à pied dans trois salles devant douze œuvres, avec visite guidée et audioguide, zoom sur les détails, visualisation d'une toile chez soi et formulaire de contact. Démonstration pensée pour proposer à chaque artiste sa propre galerie 3D.",
+    tags: ["3D", "WebGL", "Galerie virtuelle", "Audioguide"],
+    href: "https://taar-galerie.vercel.app/",
+    color: "var(--accent-blue)",
+    metier: "Applications et autres",
+    year: "2026",
+  },
+  {
     title: "PokéWatch",
     subtitle: "Market Surveillance Pokémon TCG",
     desc: "Pipeline d'ingestion Pokémon TCG, stockage Supabase/Postgres, règles de détection PL/pgSQL, dashboard Next.js et rapports narratifs Groq LLM. CI GitHub Actions F1=1.00.",
