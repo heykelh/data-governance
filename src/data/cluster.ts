@@ -136,7 +136,7 @@ export const CATEGORIES: ClusterCategory[] = [
     hex: "#f472b6",
     skills: ["LangGraph", "RAG", "Groq", "Gemini", "Langfuse", "Évaluation LLM"],
     projects: [
-            {
+      {
         title: "REGARD",
         desc: "Copilote IA de conformité bancaire : LangGraph, RAG, refus motivés, 28 cas de test validés.",
         href: "https://regard-wine.vercel.app/",
@@ -165,7 +165,7 @@ export const CATEGORIES: ClusterCategory[] = [
         href: "https://pokewatch-three.vercel.app/",
         tag: "Live",
       },
-            {
+      {
         title: "CryptoBot",
         desc: "Pipeline API, ingestion, SQL et visualisation sur données crypto en quasi temps réel.",
         href: "https://www.canva.com/design/DAG1I0Dd_a4/p3QvJvqgTTjs9Dek5_j0Lw/edit",
@@ -176,6 +176,12 @@ export const CATEGORIES: ClusterCategory[] = [
         desc: "Plateforme data du marché de l'entrepôt logistique, construite sur données publiques.",
         href: "https://dockz.vercel.app/",
         tag: "Live",
+      },
+      {
+        title: "JobHunter",
+        desc: "Veille automatisée des offres d'emploi : collecte, filtres, dédoublonnage et alertes ntfy. Outil personnel.",
+        href: "https://github.com/heykelh/jobhunter",
+        tag: "GitHub",
       },
       kualaLumpur,
     ],
@@ -194,7 +200,7 @@ export const CATEGORIES: ClusterCategory[] = [
         href: "https://datarcade.vercel.app/",
         tag: "Live",
       },
-            {
+      {
         title: "Spin the Stack",
         desc: "Jeu rétro 8-bit à roues : pipelines à construire, probabilités cachées, carrière data jusqu'au niveau Chief.",
         href: "https://spin-the-stack.vercel.app/",
@@ -206,13 +212,13 @@ export const CATEGORIES: ClusterCategory[] = [
         href: "https://last-seat-game.vercel.app/",
         tag: "Live",
       },
-            {
+      {
         title: "Nabeul City",
         desc: "Représentation 3D de Nabeul et Hammamet, construite d'après la vraie carte des deux villes.",
         href: "https://nabeul-city.vercel.app/",
         tag: "Live",
       },
-            {
+      {
         title: "Afrika Odyssey",
         desc: "Jeu rétro 8-bit gratuit à travers 55 pays d'Afrique : runner et aventure, 600+ lieux réels, boss, bilingue.",
         href: "https://afrika-odyssey.vercel.app/",
